@@ -71,7 +71,7 @@
                     text = ''
                         export LUANTI_GAME_PATH="${games}"
 
-                        world="''${LUANTI_WORLD_PATH:-$HOME/srv/world}"
+                        world="''${LUANTI_SERVER_WORLD_DIR:-$HOME/srv/world}"
                         mkdir -p "$world"
 
                         exec ${lib.getExe pkgs.luanti-server} \
